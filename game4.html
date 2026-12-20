@@ -430,7 +430,7 @@ function App() {
                 )}
                 <button type="button" onClick={openBoard}
                   className="mt-3 flex w-full items-center justify-center gap-2 rounded-2xl border-2 border-[var(--teal)] bg-white/60 px-6 py-3 font-bold text-[var(--teal)] hover:bg-white">
-                  <Users size={20} /> <span dir="rtl" lang="ar">لوحة مشاركات الطلاب</span>
+                  <Users size={20} /> <span dir="rtl" lang="ar">لوحة مشاركات الطلبة</span>
                 </button>
               </section>
 
@@ -741,9 +741,9 @@ function App() {
                 </div>
 
                 <p className="mt-4 text-sm font-bold text-[var(--muted)]">
-                  {saveState === "saving" && "Saving your result to لوحة مشاركات الطلاب…"}
-                  {saveState === "saved" && "✔ Saved to لوحة مشاركات الطلاب. تم حفظ نتيجتك"}
-                  {saveState === "failed" && "Your result could not be saved to لوحة مشاركات الطلاب right now."}
+                  {saveState === "saving" && "Saving your result to لوحة مشاركات الطلبة…"}
+                  {saveState === "saved" && "✔ Saved to لوحة مشاركات الطلبة. تم حفظ نتيجتك"}
+                  {saveState === "failed" && "Your result could not be saved to لوحة مشاركات الطلبة right now."}
                 </p>
 
                 <div className="mt-5 flex flex-col gap-2.5 sm:flex-row">
@@ -751,7 +751,7 @@ function App() {
                     <RotateCcw size={20} /> Play Again <span dir="rtl" lang="ar">العب مرة أخرى</span>
                   </button>
                   <button type="button" onClick={openBoard} className="flex flex-1 items-center justify-center gap-2 rounded-2xl border-2 border-[var(--teal)] bg-white/70 px-5 py-3.5 font-bold text-[var(--teal)] hover:bg-white">
-                    <Users size={20} /> <span dir="rtl" lang="ar">لوحة مشاركات الطلاب</span>
+                    <Users size={20} /> <span dir="rtl" lang="ar">لوحة مشاركات الطلبة</span>
                   </button>
                   <button type="button" onClick={() => { sfx.click(); setPhase("front"); window.scrollTo({ top: 0 }); }} className="flex flex-1 items-center justify-center gap-2 rounded-2xl border-2 border-[#d8c08a] bg-white/50 px-5 py-3.5 font-bold hover:bg-white">
                     <Home size={20} /> Home <span dir="rtl" lang="ar">الرئيسية</span>
@@ -792,7 +792,7 @@ function App() {
             <div className="anim-fade-up mx-auto max-w-4xl">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <h1 className="flex items-center gap-2 text-[clamp(1.4rem,5vw,2.1rem)] font-bold text-[var(--cream)]">
-                  <Users className="text-[var(--gold-light)]" /> <span dir="rtl" lang="ar" className="text-[var(--gold-light)]">لوحة مشاركات الطلاب</span>
+                  <Users className="text-[var(--gold-light)]" /> <span dir="rtl" lang="ar" className="text-[var(--gold-light)]">لوحة مشاركات الطلبة</span>
                 </h1>
                 <div className="flex gap-2">
                   <button type="button" onClick={() => { sfx.click(); void loadBoard(); }} className="flex items-center gap-1.5 rounded-xl border border-[rgba(217,164,65,.6)] bg-[rgba(7,51,44,.8)] px-4 py-2.5 font-bold text-[var(--gold-light)] hover:bg-[rgba(11,79,67,.9)]">
@@ -803,13 +803,13 @@ function App() {
                   </button>
                 </div>
               </div>
-              <p className="mt-2 text-sm text-[#cfe6da]">Collective results from all students who finished the game. <span dir="rtl" lang="ar">نتائج جميع الطلاب الذين أنهوا اللعبة.</span></p>
+              <p className="mt-2 text-sm text-[#cfe6da]">Collective results from all students who finished the game. <span dir="rtl" lang="ar">نتائج جميع الطلبة الذين أنهوا اللعبة.</span></p>
 
               <section className="parchment mt-4 overflow-hidden rounded-3xl border-2 border-[var(--gold)] shadow-[0_18px_50px_rgba(0,0,0,.45)]">
                 {boardState === "loading" && <p className="p-8 text-center font-bold text-[var(--muted)]">Loading results… <span dir="rtl" lang="ar">جارٍ تحميل النتائج…</span></p>}
                 {boardState === "failed" && (
                   <div className="p-8 text-center">
-                    <p className="font-bold text-[var(--rose)]">لوحة مشاركات الطلاب could not be loaded right now.</p>
+                    <p className="font-bold text-[var(--rose)]">لوحة مشاركات الطلبة could not be loaded right now.</p>
                     <button type="button" onClick={() => void loadBoard()} className="mt-3 rounded-xl bg-[var(--teal)] px-5 py-2.5 font-bold text-white">Try again</button>
                   </div>
                 )}
